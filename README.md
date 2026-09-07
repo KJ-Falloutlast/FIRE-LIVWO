@@ -20,7 +20,7 @@ Yingjie Zhao<sup>1</sup> ·
 <sup>†</sup> Corresponding author
 
 [![Project Page](https://img.shields.io/badge/Project-Page-ee4f38?style=for-the-badge&logo=githubpages&logoColor=white)](https://kj-falloutlast.github.io/FIRE-LIVWO/)
-[![Paper](https://img.shields.io/badge/Paper-PDF-f2b94b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](FIRE_LIVWO_Robust_LiDAR_Inertial_Visual_Wheel_Odometry_via_Failure_Immune_mmWave_Radar_Enhancement.pdf)
+[![Paper](https://img.shields.io/badge/Paper-PDF-f2b94b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://arxiv.org/abs/2609.05325)
 [![Video](https://img.shields.io/badge/Video-1_minute-173f5f?style=for-the-badge&logo=youtube&logoColor=white)](IROS26_4178_VI_i.mp4)
 
 [![Conference](https://img.shields.io/badge/IROS-2026-151a24.svg)](https://2026.ieee-iros.org/)
